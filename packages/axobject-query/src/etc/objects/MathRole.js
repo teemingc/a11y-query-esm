@@ -1,0 +1,14 @@
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const MathRole = {
+  relatedConcepts: [
+    {
+      module: 'ARIA',
+      concept: {
+        name: 'math',
+      },
+    },
+  ],
+  type: 'structure',
+};
+
+export default MathRole;

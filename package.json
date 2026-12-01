@@ -1,0 +1,13 @@
+{
+	"name": "a11y-query-esm",
+	"private": true,
+	"type": "module",
+	"description": "Generates ESM builds of aria-query and axobject-query with JSDoc types from their upstream repositories",
+	"scripts": {
+		"sync": "node sync.js",
+		"sync:latest": "node sync.js --latest"
+	},
+	"devDependencies": {
+		"typescript": "^5.5.4"
+	}
+}

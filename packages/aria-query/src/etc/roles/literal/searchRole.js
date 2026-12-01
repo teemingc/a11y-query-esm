@@ -1,0 +1,34 @@
+/** @type {import('../../../types.js').ARIARoleDefinition} */
+const searchRole = {
+  abstract: false,
+  accessibleNameRequired: false,
+  baseConcepts: [],
+  childrenPresentational: false,
+  nameFrom: [
+    'author',
+  ],
+  prohibitedProps: [],
+  props: {},
+  relatedConcepts: [
+    {
+      concept: {
+        name: 'search',
+      },
+      module: 'HTML',
+    },
+  ],
+  requireContextRole: [],
+  requiredContextRole: [],
+  requiredOwnedElements: [],
+  requiredProps: {},
+  superClass: [
+    [
+      'roletype',
+      'structure',
+      'section',
+      'landmark',
+    ],
+  ],
+};
+
+export default searchRole;

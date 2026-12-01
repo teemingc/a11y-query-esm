@@ -1,0 +1,32 @@
+{
+  "name": "axobject-query",
+  "version": "0.0.0-set-by-sync",
+  "description": "Programmatic access to information about the AXObject Model",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/A11yance/axobject-query.git"
+  },
+  "keywords": [
+    "accessibility"
+  ],
+  "author": "Jesse Beach <splendidnoise@gmail.com>",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/A11yance/axobject-query/issues"
+  },
+  "homepage": "https://github.com/A11yance/axobject-query#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "aria-query",
+  "version": "5.3.2",
+  "description": "Programmatic access to the ARIA specification",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/A11yance/aria-query.git"
+  },
+  "keywords": [
+    "accessibility",
+    "ARIA"
+  ],
+  "author": "Jesse Beach <splendidnoise@gmail.com>",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/A11yance/aria-query/issues"
+  },
+  "homepage": "https://github.com/A11yance/aria-query#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}

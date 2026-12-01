@@ -1,0 +1,14 @@
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const LineBreakRole = {
+  relatedConcepts: [
+    {
+      module: 'HTML',
+      concept: {
+        name: 'br',
+      },
+    },
+  ],
+  type: 'structure',
+};
+
+export default LineBreakRole;

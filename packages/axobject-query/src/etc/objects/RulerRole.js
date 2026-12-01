@@ -1,0 +1,7 @@
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const RulerRole = {
+  relatedConcepts: [],
+  type: 'structure',
+};
+
+export default RulerRole;

@@ -1,0 +1,48 @@
+{
+	"aria-query": {
+		"repo": "https://github.com/A11yance/aria-query.git",
+		"commit": "c151dafa6ab17143479e5aeaa0826a3d657cc5be",
+		"data": "etc/",
+		"arrays": [
+			"ariaPropsMap.js",
+			"domMap.js"
+		],
+		"types": [
+			"flow/aria.js",
+			"flow/local.js"
+		],
+		"replaced": {
+			"src/ariaPropsMap.js#logic": "5f2661295fb916af",
+			"src/domMap.js#logic": "15bdf6d61e8c0438",
+			"src/elementRoleMap.js": "6ad7c78db565a618",
+			"src/index.js": "f84e26c748c7c8ea",
+			"src/roleElementMap.js": "20c0468f81f460d2",
+			"src/rolesMap.js": "e7978d541fe6ada1",
+			"src/util/iterationDecorator.js": "0512bab6c8986c52",
+			"src/util/iteratorProxy.js": "fb881e9401852c8a",
+			"types#map": "83e4233196c36e2d"
+		}
+	},
+	"axobject-query": {
+		"repo": "https://github.com/A11yance/axobject-query.git",
+		"commit": "526857dddc3a592284441bd70e4a2162770375e5",
+		"data": "etc/",
+		"arrays": [
+			"AXObjectsMap.js"
+		],
+		"types": [
+			"flow/axom.js",
+			"flow/local.js"
+		],
+		"replaced": {
+			"src/AXObjectElementMap.js": "92e4a208fc643405",
+			"src/AXObjectRoleMap.js": "1db4ee03970dd290",
+			"src/AXObjectsMap.js#logic": "5115e2aec645620a",
+			"src/elementAXObjectMap.js": "e309b6c718bc9fe8",
+			"src/index.js": "092e8677e97c9458",
+			"src/util/iterationDecorator.js": "dad6f522c3837121",
+			"src/util/iteratorProxy.js": "0ee33faa429f88af",
+			"types#map": "ef01f525449b0fbb"
+		}
+	}
+}

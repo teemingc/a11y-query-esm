@@ -1,0 +1,14 @@
+/** @type {import('../../types.js').AXObjectModelDefinition} */
+const SplitterRole = {
+  relatedConcepts: [
+    {
+      module: 'ARIA',
+      concept: {
+        name: 'separator',
+      },
+    },
+  ],
+  type: 'widget',
+};
+
+export default SplitterRole;
